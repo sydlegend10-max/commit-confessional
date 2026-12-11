@@ -24,11 +24,43 @@ Point it at any git repo and it reads your commit log, then tells you what it fo
   Go in peace, and write better commit messages.
 ```
 
-## Install
+## Quick start (beginner friendly)
+
+You need two things installed first: [Python](https://www.python.org/downloads/) (tick "Add Python to PATH" during setup) and [Git](https://git-scm.com/downloads).
+
+**Option 1: one command (easiest)**
 
 ```bash
+pip install git+https://github.com/sydlegend10-max/commit-confessional.git
+```
+
+Then open any git project folder and run:
+
+```bash
+confess
+```
+
+**Option 2: no install, just download**
+
+1. Click the green **Code** button at the top of this page, then **Download ZIP**.
+2. Unzip it.
+3. Open a terminal inside any git project and run:
+
+```bash
+python path/to/commit-confessional/confess.py .
+```
+
+(On Windows, use `py` instead of `python` if `python` isn't recognized.)
+
+**Option 3: clone it**
+
+```bash
+git clone https://github.com/sydlegend10-max/commit-confessional.git
+cd commit-confessional
 pip install .
 ```
+
+If `confess` says "not recognized" after installing, close and reopen your terminal.
 
 ## Usage
 
