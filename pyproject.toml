@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "commit-confessional"
+version = "0.1.0"
+description = "Your git history, but it judges you."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+confess = "confess:main"
+
+[tool.setuptools]
+py-modules = ["confess"]
